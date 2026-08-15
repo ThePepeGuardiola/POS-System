@@ -8,3 +8,12 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Base de Datos
+pos_system.db
+
+# IDE
+.vscode
+
+# Extensions
+.qodo
